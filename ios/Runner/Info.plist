@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+	<!-- ============================================================
+	     CONFIGURAÇÕES GERAIS DO APP
+	     Equivalente ao bloco <application> do AndroidManifest.xml.
+	     ============================================================ -->
+
+	<!-- Nome exibido abaixo do ícone na tela inicial do iPhone -->
+	<key>CFBundleDisplayName</key>
+	<string>Sensores Flutter</string>
+
+	<!-- Identificador único do app na App Store (Bundle ID) -->
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+
+	<!-- Nome interno do bundle (não visível ao usuário) -->
+	<key>CFBundleName</key>
+	<string>flutter_sensores_demo</string>
+
+	<!-- Versão exibida na App Store (equivale ao "version" do pubspec.yaml) -->
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+
+	<!-- Build number interno (equivale ao "+1" do pubspec.yaml) -->
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+
+	<!-- Tipo do pacote: APPL = aplicativo iOS padrão -->
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+
+	<!-- Assinatura do desenvolvedor (herdada do Xcode) -->
+	<key>CFBundleSignature</key>
+	<string>????</string>
+
+	<!-- Versão mínima do iOS suportada (Flutter 3.x exige iOS 12+) -->
+	<key>MinimumOSVersion</key>
+	<string>12.0</string>
+
+	<!-- Orientações suportadas em iPhone -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+
+	<!-- Orientações suportadas em iPad -->
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+
+	<!-- Necessário para o Flutter renderizar corretamente na tela cheia -->
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+
+	<!-- Entry point do app (padrão Flutter) -->
+	<key>NSPrincipalClass</key>
+	<string>FlutterApplication</string>
+
+	<!-- ============================================================
+	     PERMISSÕES DE HARDWARE — Conceito: Info.plist no iOS
+	     
+	     Diferente do Android (onde se declara a permissão técnica),
+	     no iOS é obrigatório declarar uma JUSTIFICATIVA em texto.
+	     Essa string é exibida no diálogo nativo de permissão do sistema.
+	     
+	     REGRA: Se a chave não existir aqui e o plugin tentar
+	     solicitar a permissão, o iOS encerra o app imediatamente
+	     com erro: "This app has crashed because it attempted to
+	     access privacy-sensitive data without a usage description."
+	     ============================================================ -->
+
+
+	<key>NSCameraUsageDescription</key>
+	<string>Este app usa a câmera para capturar fotos em tempo real.</string>
+
+	<key>NSMicrophoneUsageDescription</key>
+	<string>O acesso ao microfone é solicitado pelo plugin de câmera do iOS.</string>
+
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Este app usa sua localização para exibir dados de GPS.</string>
+
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Este app usa sua localização em segundo plano para monitoramento contínuo.</string>
+
+</dict>
+</plist>
