@@ -1,0 +1,40 @@
+name: flutter_sensores_demo
+description: >
+  Aplicação didática para demonstração de acesso à câmera,
+  GPS e sensores em Flutter. Desenvolvida para o Exame Didático
+  da disciplina Programação para Dispositivos Móveis II.
+version: 1.0.0+1
+
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Plugin oficial de câmera - usa CameraX no Android
+  camera: ^0.11.0+2
+
+  # Plugin padrão de mercado para geolocalização multiplataforma
+  geolocator: ^13.0.2
+
+  # Plugin para sensores (acelerômetro, giroscópio, barômetro, magnetômetro)
+  sensors_plus: ^6.1.1
+
+  # Gerenciamento de permissões em tempo de execução
+  permission_handler: ^11.3.1
+
+  # Ícones Material extras
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
